@@ -12,6 +12,8 @@
     <PackageReference Include="DSharpPlus" Version="4.5.3" />
     <PackageReference Include="DSharpPlus.CommandsNext" Version="4.5.3" />
     <PackageReference Include="DSharpPlus.Interactivity" Version="4.5.3" />
+    <PackageReference Include="LibreHardwareMonitorLib" Version="0.9.7-pre785" />
+    <PackageReference Include="System.Diagnostics.PerformanceCounter" Version="11.0.0" />
   </ItemGroup>
 
 </Project>
